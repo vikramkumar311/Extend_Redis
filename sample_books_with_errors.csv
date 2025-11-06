@@ -1,0 +1,6 @@
+title,author,isbn,publishedYear,genre,price,description,stock,publisher,language,pages,format,rating
+Invalid Book 1,,9780743273565,1925,Fiction,12.99,Missing author,50,Scribner,English,180,paperback,4.2
+Invalid Book 2,Test Author,invalid-isbn,1925,Fiction,12.99,Invalid ISBN format,50,Scribner,English,180,paperback,4.2
+Invalid Book 3,Test Author,9780743273566,2025,Fiction,12.99,Future year,50,Scribner,English,180,paperback,4.2
+Invalid Book 4,Test Author,9780743273567,1925,Fiction,-12.99,Negative price,50,Scribner,English,180,paperback,4.2
+Valid Book After Errors,Valid Author,9780743273568,1925,Fiction,12.99,This should work,50,Scribner,English,180,paperback,4.2
